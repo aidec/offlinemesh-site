@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Offline Mesh 隱私權政策</title>
+<meta name="description" content="Offline Mesh 如何處理你的資料">
+<style>
+:root{color-scheme:light dark;--b:#f4f6ef;--c:#fff;--t:#193730;--m:#4d655d;--a:#146549;--l:#d3ddd0}
+@media(prefers-color-scheme:dark){:root{--b:#101a17;--c:#182521;--t:#e4eee8;--m:#a5bab1;--a:#8fd6b4;--l:#30443c}}
+*{box-sizing:border-box}body{margin:0;background:var(--b);color:var(--t);font:17px/1.75 system-ui,-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif}
+main{max-width:760px;margin:0 auto;padding:28px 20px 60px;overflow-wrap:anywhere}h1{font-size:28px;line-height:1.35;margin:8px 0}h2{font-size:21px;line-height:1.4;margin:36px 0 8px;padding-top:20px;border-top:1px solid var(--l)}
+p{margin:10px 0}ul,ol{padding-left:1.4em}li{margin:8px 0}a{color:var(--a)}.s{color:var(--m);font-size:15px}
+dl{background:var(--c);border:1px solid var(--l);border-radius:12px;padding:6px 16px;margin:14px 0}dt{font-weight:600;margin-top:10px}dd{margin:2px 0 10px}
+</style>
+</head>
+<body>
+<main>
+<h1>Offline Mesh 隱私權政策</h1>
+<p>最後更新：2026 年 12 月 27 日。適用於 Android、iOS、Windows 與 macOS 版 Offline Mesh，由 AIDEC 開發與維護。</p>
+<h2>我們不收集資料</h2>
+<p>使用本 App 不需註冊帳號。App 內沒有廣告或追蹤，我們也沒有加入分析工具。開發者沒有伺服器會收到你的訊息、位置、聯絡人或使用紀錄，也不會出售或與第三方共用這些資料。Android 版使用的 Google 元件請見下方「第三方元件」。</p>
+<h2>留在裝置上的資料</h2>
+<ul>
+<li>你設定的名稱、識別金鑰、聯絡人、訊息、附件、封鎖名單與偏好設定，都存在你的裝置。</li>
+<li>手機版的金鑰與密碼放在系統的安全儲存區。</li>
+<li>開啟或分享附件時，App 會在自己的暫存區建立副本，系統可能在空間不足時清除。你另存或分享到其他 App 的副本，由該 App 保管。</li>
+<li>App 不會上傳備份。如果你開啟了 iPhone 的 iCloud 或電腦備份，備份可能包含本 App 的資料，由 Apple 或你的電腦保管。</li>
+<li>解除安裝手機版會刪除聊天紀錄、聯絡人與附件，開發者無法代為救回。iPhone 的系統安全儲存區在解除安裝後可能仍保留識別金鑰與密碼，這些資料只留在該裝置，不會傳給我們。桌面版的資料在使用者資料夾的 <code>.offline-mesh-desktop</code>，刪除該資料夾即清除。</li>
+</ul>
+<h2>會傳給其他裝置的資料</h2>
+<ul>
+<li><strong>私訊與群組內容</strong>採端對端加密，只有你選的對象能讀取，途中的裝置只能轉送密文。</li>
+<li><strong>裝置名稱、公開識別碼與連線狀態</strong>會讓附近裝置看到，用來尋找隊友與安排路線。</li>
+<li><strong>公眾頻道與 SOS</strong> 是明文，附近任何人都看得到。只有在你選擇附上時才包含座標。</li>
+<li><strong>訪客網頁</strong>開啟後，持有網址的人可看到你開放的內容。網頁只在同一個區域網路內提供，使用未加密的 HTTP，請勿用於敏感資訊。</li>
+<li><strong>照片</strong>傳送前會重新壓縮，不附帶拍攝地點等資訊。以「檔案」傳送時會原樣送出，檔案內含的資訊也會一併傳給對方。</li>
+<li>已送達其他裝置的副本無法遠端刪除。</li>
+</ul>
+<h2>場域站、託管與組織認證</h2>
+<p>你可以選擇連入他人架設的場域站。站方可看到你的裝置名稱、識別碼、網路位址及轉送時間。群主開啟託管並授權時，該站可讀取那個公開群的內容。加入組織認證時，認證中心會保存你登記的識別碼與名稱。這些站台由各自的營運者負責，請只連入你信任的站。</p>
+<h2>系統權限</h2>
+<dl>
+<dt>藍牙、附近裝置、區域網路</dt><dd>尋找附近的裝置並交換訊息。啟用通訊後，iPhone 離開 App 仍會用藍牙收發，停止通訊即結束。藍牙廣播不含名稱、公開識別碼或訊息：iPhone 只有固定的服務代碼，Android 另有一組會更換的短代碼，用來避免重複連線</dd>
+<dt>相機</dt><dd>只用於掃描 QR Code</dd>
+<dt>麥克風</dt><dd>只在你錄製語音訊息時使用</dd>
+<dt>照片與檔案</dt><dd>只讀取你選擇分享的項目</dd>
+<dt>位置</dt><dd>只在你分享位置、附加座標時讀取。舊版 Android 尋找附近裝置也需要此權限</dd>
+<dt>通知</dt><dd>提醒新訊息、公告與 SOS。預設顯示寄件人名稱與部分內容，可在設定改成只顯示名稱或都不顯示。內容只交給裝置的系統通知，不經過網路</dd>
+</dl>
+<p>所有權限都可以在系統設定關閉，關閉後相關功能無法使用。</p>
+<h2>第三方元件</h2>
+<p>附近連線功能使用 Google Nearby Connections。iPhone 版把這個元件內建在 App 中，只用來連接附近裝置。Android 版透過 Google Play 服務提供。</p>
+<p>Android 版掃描 QR Code 使用 Google ML Kit，影像在裝置上處理。這個元件可能把裝置資訊、效能與使用狀況等診斷資料傳給 Google，但不包含你掃描的影像。iPhone 版不含這個元件。以上 Google 元件的資料處理適用 <a href="https://policies.google.com/privacy">Google 隱私權政策</a>。</p>
+<p>從座標點選「開啟地圖」、開發者網站或贊助頁時，會交由你的瀏覽器或地圖 App 處理。</p>
+<h2>保留時間</h2>
+<p>等待轉送的加密訊息最長保留 3 天，公開訊息在 1 小時後移除。群組長期記事保留到群主撤下。聊天紀錄保留到你移除 App 或資料。</p>
+<h2>檢舉、兒童與聯絡方式</h2>
+<p>你可以在 App 內封鎖或檢舉其他使用者。檢舉會開啟你的郵件程式，內容由你確認後才寄出，我們只用來處理該案件。</p>
+<p>公眾頻道可能出現陌生人的訊息，不適合兒童單獨使用。</p>
+<p>政策內容變更時會更新本頁日期。問題請寄 <a href="mailto:opweb666@gmail.com">opweb666@gmail.com</a>。</p>
+<h2 lang="en">Privacy Policy (English summary)</h2>
+<p lang="en">Offline Mesh requires no account and contains no ads or tracking, and we have added no analytics. The developer operates no server that receives your messages, location, contacts or usage data. Private and group messages are end-to-end encrypted and exchanged directly between devices or through relays that only see ciphertext. Photos are re-encoded without location metadata; items sent as files are sent unchanged. The optional guest page is served over unencrypted HTTP on the local network only. Your device name, public identifier and connection status are visible to nearby devices. The public channel and SOS messages are unencrypted and visible to anyone nearby; coordinates are included only if you attach them. If you join a relay station run by someone else, its operator can see your device name, identifier, network address and timing. While communication is turned on, Bluetooth keeps exchanging messages after you leave the app on iPhone; turning communication off stops it. Bluetooth advertisements contain no name, public identifier or message: a fixed service code on iPhone, plus a short changing code on Android that avoids duplicate connections. Camera is used only to scan QR codes, microphone only while recording voice messages, and location only when you share it (older Android versions also need it to find nearby devices). On Android, QR scanning uses Google ML Kit: images are processed on the device, but the component may send device, performance and usage diagnostics to Google under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. The iPhone app does not contain ML Kit. Uninstalling the app deletes chats, contacts and attachments; on iPhone, identity keys and passwords may remain in the system keychain on that device. If you use iCloud or computer backups, they may include app data. You can block and report users in the app. Contact: <a href="mailto:opweb666@gmail.com">opweb666@gmail.com</a>.</p>
+<p class="s"><a href="support.html">使用支援 Support</a></p>
+</main>
+</body>
+</html>
